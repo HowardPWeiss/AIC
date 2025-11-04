@@ -1,0 +1,53 @@
+// bDebugLoadParameters, true
+// bDoTellAIC5, true
+bAddBilevelCellsToCellLinkXs, true
+// bDoTellAIC6, true
+bAddMultilevelCellsToCellLinkXs, true
+// bDoTellAICA - list CellLInkXsorted in journal
+bDoTellAICA, false
+// bDoTellAICC8 - display lastCellLinkXStrongWeak before CanConcatenate
+bDoTellAICC8, false
+// bDoTellAICC10 - display CandidateList
+// bDoTellAICC10, true
+// bDoTellAICC11 - report same cell different  value
+// bDoTellAICC11, true
+// bDoTellEBC3 - ListBilevelChains
+bDoTellEBC3, false
+// bDisplayChainsPerIteration - FindChainsNew - display StrongWeakLists each iteration
+bDisplayListsPerIteration, false
+// bCheckSameCellDifferentValueInChain - look for conflicts/contradiction
+bCheckSameCellDifferentValueInChain, false
+// bCreateBilevelStartOnly - only create chains that start with a bilevel cell
+bCreateBilevelStartOnly, false
+// bWeakLinkStartsEndwithBilevel - weak link must start end with a bilevel cell
+bWeakLinkStartsEndwithBilevel, false
+// bDebugVersion4 - display verbose information on dictionary usage in add
+bDebugVersion4, false
+// bCheckBilevelForContradiction - check other value for bilevel loops
+bCheckBilevelForContradiction, false
+// bDisplayContradictions = false; // display contradictions when found
+bDisplayContradictions, true
+// for FullChains.chains
+bDoTellC, false
+bDoTellC1, false
+bDoTellD, false
+bDoTellY, false
+bDoTellI, false
+bDoTellQ, false
+bDoTellO, false
+bDoTellS, false
+bDoTellXYChain, false
+// for ChainBackwards
+bDoTellFPL, false
+bDoTellCB, false                
+//filename, "WXYZWing Exemplar 1.txt"
+//filename, "WXYZ Exemplar AIC 1 2025.07.11 1605.txt"
+//filename, "AlternatingInferenceChains Exemplar 5.txt"
+//filename, "XYChain Exemplar 1.txt"
+//filename, "WXYZ Exemplar AIC 1 2025.06.25 2020.txt"
+//filename, "AlignedPairExclusion Type 1.txt"
+//filename, "InvokeMedusaInWXYZExemplar1.txt 2025.06.27 1505.txt"
+//filename, "Medusa 3D Rule 1.txt"
+filename, "BostonGlobe 2025.08.10 partial.txt"
+
+

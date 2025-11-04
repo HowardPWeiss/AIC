@@ -1,0 +1,38 @@
+Notes
+
+1) ps -C <cmd> to find processes running command <cmd> e.g. ps -C AIC
+2) ps -T -C <cmd> to find threads for processes running <cmd> e.g. ps -T -C AIC
+3) pgrep -l <cmd> to find process running command  <cmd> e.g. pgrep -l AIC
+4) perf record -p $(pgrep your_command_here) sleep 60 (what does sleep 60 do? runs into perf events and tool security issues)
+
+ perf record -p $(pgrep -l AIC) sleep 607
+Error:
+Access to performance monitoring and observability operations is limited.
+Consider adjusting /proc/sys/kernel/perf_event_paranoid setting to open
+access to performance monitoring and observability operations for processes
+without CAP_PERFMON, CAP_SYS_PTRACE or CAP_SYS_ADMIN Linux capability.
+More information can be found at 'Perf events and tool security' document:
+https://www.kernel.org/doc/html/latest/admin-guide/perf-security.html
+perf_event_paranoid setting is 4:
+  -1: Allow use of (almost) all events by all users
+      Ignore mlock limit after perf_event_mlock_kb without CAP_IPC_LOCK
+>= 0: Disallow raw and ftrace function tracepoint access
+>= 1: Disallow CPU event access
+>= 2: Disallow kernel profiling
+To make the adjusted perf_event_paranoid setting permanent preserve it
+in /etc/sysctl.conf (e.g. kernel.perf_event_paranoid = <setting>)
+
+5) htop then filter F4 by <cmd> e.g. for Filter: AIC
+
+6) KDAB Hotspot
+
+KDAB Hotspot is a GUI that can analyze perf record output and also show context switches and core utilization if the profiles have been recorded with -e sched:sched_switch --switch-events --sample-cpu
+
+enter image description here
+
+
+7)
+
+sudo perf record -e sched:* -T -p 215933 -- sleep 20
+sudo perf sched timehist
+

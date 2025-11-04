@@ -1,0 +1,328 @@
+Debug Configuration 2025-10-29 21:32:14
+19 Bilevel Cells
+20 Multilevel Cells
+608 SharedValues
+38 Bilevel, 94 Bilocation, 338 Weak 138 Multilevel 0 Strong
+270 Strong, 608 Weak Entries in Dictionary
+>> FindChainsNew ForceKeyOfInterest Start 1.6
+>> FindChainsNew ForceKeyOfInterest End 18008.5
+>> FindChainsNew Declare StringBuilder Start 18056.2
+>> FindChainsNew Declare StringBuilder End 18076.4
+>> FindChainsNew Create statistics List Start 18095
+>> FindChainsNew Create statistics List End 18133.2
+FindChainsNew Start
+>> FindChainsNew Create Timers Start 18168.2
+>> FindChainsNew Create Timers End 18437.5
+>> CreateInitialStrongWeakChains Start 18466.6
+CreateInitialStrongWeakChains Start TotalInterationTime 0 CreateChains 47.6 DeltaCreateChains 47.6
+CreateInitialStrongWeakChainsUser Start TotalInterationTimeUser 0 CreateChainsUser 255092 DeltaCreateChainsUser -146
+CreateInitialStrongWeakChainsTotal Start TotalInterationTimeTotal 0 CreateChainsTotal 271307 DeltaCreateChainsTotal -142
+CreateInitialStrongWeakChains Start
+>> CreateInitialStrongweakChains start 18569.1
+>> CreateInitialStrongweakChains timerCreateChains start 18587.7
+>> CreateInitialStrongweakChains timerCreateChains end 19273.3
+CreateChains 685.4 microseconds
+Created 94 strongWeakLists
+CreateInitialStrongWeakChains End
+>> CreateInitialStrongweakChains end 19353.3
+>> CreateInitialStrongWeakChains End 19372.6
+CreateInitialStrongWeakChains End TotalInterationTime 0 CreateChains 953.8 DeltaCreateChains 906.2
+>> EliminateSingleObjects Start 19410.3
+EliminateSingleObjects Start End TotalInterationTime 0 CreateChains 989.1 DeltaCreateChains 35.3
+6 cells appear once
+88 elements remain
+>> EliminateSingleObjects End 19546.1
+EliminateSingleObjects End TotalInterationTime 0 CreateChains 1124.8 DeltaCreateChains 135.7
+Prefill Start TotalInterationTime 0 CreateChains 1261.5 DeltaCreateChains 136.7
+Prefill thread  1 duration    .029 start 52.4686 end 52.4973
+Prefill thread  4 duration    .029 start 52.4679 end 52.4971
+Prefill thread  6 duration    .026 start 52.4710 end 52.4966
+Prefill thread  7 duration    .027 start 52.4698 end 52.4966
+Prefill End TotalInterationTime 0 CreateChains 55357.8 DeltaCreateChains 54096.3
+---------- Start Iterate_0 ----------
+Currently do not recycle ListAndList objects so total is cumulative
+Refill Reservoir iteration 0 - have 0 ListAndList instances 0 _listStrongWeakList.Count
+_listStrongWeakList.Count 0 allocatedCount 0 unallocatedCount 0 allocatedCount+unallocatedCount 0
+ListsToKeep 0 ListsToReturn 0 ListsToKeep+ListsToReturn 0
+
+
+
+
+*** LogLinkedlistStrongWeakListInuse Start ****
+Reservoir: _listStrongWeakList.Count 0 _linkedlistStrongWeakListInuse.Count 0 _linkedlistStrongWeakFree.Count 0
+Reservoir: _listStrongWeakList.Count 0 _linkedlistStrongWeakListInuse.Count + _linkedlistStrongWeakFree.Count 0
+*** LogLinkedlistStrongWeakListInuse   End ****
+
+Environment.ProcessorCount 8 NThreads 4
+oldStrongWeakList.Count 88 Nthreads 4 nBatches 4
+88 Lists TotalDuration 256808.9 AverageDuration 2918.2829545454547
+Parallel.ForEach duration 3656 us
+Thread 1 Before newStrongweakList Count 0 Capacity 0
+Thread 1 After newStrongweakList Count 291 Capacity 512
+ConcatentateChains 0.5434
+
+**** newStrongWeakList 291 Start ****
+Remove call to ListBilevelChainsSorted
+
+**** newStrongWeakList   End ****
+291 StrongWeakList in newStrongWeakList
+79 maxStrongWeakCount, 158 maxElementCount
+>> ExtendStrongWeakList Start 74
+>> Parallel.ForEach Started 279
+>> Parallel.ForEach Ended 3746.7
+>> ClassifyThread Start 3919.3
+>> ClassifyThread End 4029.9
+>> Create NewStrongweakList Start 4033.3
+>> Create NewStrongweakList End 4339.9
+>> ExtendStrongWeakList ended at 4529.3
+---------- End Iterate_0 4568.8 microseconds ----------
+Iteration 0 TotalInterationTime 5232.5 CreateChains 65260 DeltaCreateChains 9902.2
+Iteration 0 TotalInterationTimeUser 292756 CreateChainsUser 292756 DeltaCreateChainsUser 37664
+Iteration 0 TotalInterationTimeTotal 308966 CreateChainsTotal 308966 DeltaCreateChainsTotal 37659
+---------- Start Iterate_1 ----------
+Currently do not recycle ListAndList objects so total is cumulative
+Refill Reservoir iteration 1 - have 0 ListAndList instances 848 _listStrongWeakList.Count
+_listStrongWeakList.Count 848 allocatedCount 848 unallocatedCount 0 allocatedCount+unallocatedCount 848
+ListsToKeep 291 ListsToReturn 557 ListsToKeep+ListsToReturn 848
+countByLength[ 0]  557
+countByLength[ 2]  291
+
+listByLength[ 0]  557
+listByLength[ 2]  291
+
+listsByLength[ 2] Count 20 Inuse 291 NotInuse 0 Inuse+NotInuse 291
+listByLength[ 0]  557
+listByLength[ 2]  291
+
+
+*** LogLinkedlistStrongWeakListInuse Start ****
+Reservoir: _listStrongWeakList.Count 848 _linkedlistStrongWeakListInuse.Count 848 _linkedlistStrongWeakFree.Count 0
+Reservoir: _listStrongWeakList.Count 848 _linkedlistStrongWeakListInuse.Count + _linkedlistStrongWeakFree.Count 848
+*** LogLinkedlistStrongWeakListInuse   End ****
+
+Environment.ProcessorCount 8 NThreads 4
+oldStrongWeakList.Count 291 Nthreads 4 nBatches 4
+291 Lists TotalDuration 1011718.5 AverageDuration 3476.6958762886597
+Parallel.ForEach duration 5295.1 us
+Thread 1 Before newStrongweakList Count 0 Capacity 0
+Thread 1 After newStrongweakList Count 239 Capacity 256
+ConcatentateChains 0.2425
+
+**** newStrongWeakList 239 Start ****
+Remove call to ListBilevelChainsSorted
+
+**** newStrongWeakList   End ****
+239 StrongWeakList in newStrongWeakList
+65 maxStrongWeakCount, 195 maxElementCount
+>> ExtendStrongWeakList Start 2
+>> Parallel.ForEach Started 105.1
+>> Parallel.ForEach Ended 5295.9
+>> ClassifyThread Start 5475.4
+>> ClassifyThread End 5492.2
+>> Create NewStrongweakList Start 5494.3
+>> Create NewStrongweakList End 5612.3
+>> ExtendStrongWeakList ended at 5816.8
+---------- End Iterate_1 5846.4 microseconds ----------
+Iteration 1 TotalInterationTime 6514.5 CreateChains 72379.6 DeltaCreateChains 7119.6
+Iteration 1 TotalInterationTimeUser 304992 CreateChainsUser 304992 DeltaCreateChainsUser 12236
+Iteration 1 TotalInterationTimeTotal 321264 CreateChainsTotal 321264 DeltaCreateChainsTotal 12298
+---------- Start Iterate_2 ----------
+Currently do not recycle ListAndList objects so total is cumulative
+Refill Reservoir iteration 2 - have 0 ListAndList instances 1248 _listStrongWeakList.Count
+_listStrongWeakList.Count 1248 allocatedCount 691 unallocatedCount 557 allocatedCount+unallocatedCount 1248
+ListsToKeep 0 ListsToReturn 691 ListsToKeep+ListsToReturn 691
+countByLength[ 0]  718
+countByLength[ 2]  291
+countByLength[ 3]  239
+
+listByLength[ 0]  718
+listByLength[ 2]  291
+listByLength[ 3]  239
+
+listsByLength[ 2] Count 20 Inuse 291 NotInuse 0 Inuse+NotInuse 291
+listsByLength[ 3] Count 20 Inuse 239 NotInuse 0 Inuse+NotInuse 239
+listByLength[ 0]  718
+listByLength[ 2]  291
+listByLength[ 3]  239
+
+
+*** LogLinkedlistStrongWeakListInuse Start ****
+Reservoir: _listStrongWeakList.Count 1248 _linkedlistStrongWeakListInuse.Count 1248 _linkedlistStrongWeakFree.Count 0
+Reservoir: _listStrongWeakList.Count 1248 _linkedlistStrongWeakListInuse.Count + _linkedlistStrongWeakFree.Count 1248
+*** LogLinkedlistStrongWeakListInuse   End ****
+
+Environment.ProcessorCount 8 NThreads 4
+oldStrongWeakList.Count 239 Nthreads 4 nBatches 4
+239 Lists TotalDuration 1314950.4 AverageDuration 5501.884518828451
+Parallel.ForEach duration 2590.5 us
+Thread 1 Before newStrongweakList Count 0 Capacity 0
+Thread 1 After newStrongweakList Count 719 Capacity 1024
+ConcatentateChains 0.2778
+
+**** newStrongWeakList 719 Start ****
+Remove call to ListBilevelChainsSorted
+
+**** newStrongWeakList   End ****
+719 StrongWeakList in newStrongWeakList
+210 maxStrongWeakCount, 840 maxElementCount
+>> ExtendStrongWeakList Start 2.3
+>> Parallel.ForEach Started 92.8
+>> Parallel.ForEach Ended 2594.4
+>> ClassifyThread Start 2730.7
+>> ClassifyThread End 2765.1
+>> Create NewStrongweakList Start 2767.8
+>> Create NewStrongweakList End 2909.5
+>> ExtendStrongWeakList ended at 3100.7
+---------- End Iterate_2 3132.8 microseconds ----------
+Iteration 2 TotalInterationTime 4363.5 CreateChains 77332.3 DeltaCreateChains 4952.7
+Iteration 2 TotalInterationTimeUser 311993 CreateChainsUser 311993 DeltaCreateChainsUser 7001
+Iteration 2 TotalInterationTimeTotal 332523 CreateChainsTotal 332523 DeltaCreateChainsTotal 11259
+---------- Start Iterate_3 ----------
+Currently do not recycle ListAndList objects so total is cumulative
+Refill Reservoir iteration 3 - have 0 ListAndList instances 1948 _listStrongWeakList.Count
+_listStrongWeakList.Count 1948 allocatedCount 700 unallocatedCount 1248 allocatedCount+unallocatedCount 1948
+ListsToKeep 39 ListsToReturn 661 ListsToKeep+ListsToReturn 700
+countByLength[ 0]  946
+countByLength[ 3]  239
+countByLength[ 4]  763
+
+listByLength[ 0]  946
+listByLength[ 3]  239
+listByLength[ 4]  763
+
+listsByLength[ 3] Count 20 Inuse 239 NotInuse 0 Inuse+NotInuse 239
+listsByLength[ 4] Count 20 Inuse 719 NotInuse 44 Inuse+NotInuse 763
+listByLength[ 0]  946
+listByLength[ 3]  239
+listByLength[ 4]  763
+
+
+*** LogLinkedlistStrongWeakListInuse Start ****
+Reservoir: _listStrongWeakList.Count 1948 _linkedlistStrongWeakListInuse.Count 1948 _linkedlistStrongWeakFree.Count 0
+Reservoir: _listStrongWeakList.Count 1948 _linkedlistStrongWeakListInuse.Count + _linkedlistStrongWeakFree.Count 1948
+*** LogLinkedlistStrongWeakListInuse   End ****
+
+Environment.ProcessorCount 8 NThreads 4
+oldStrongWeakList.Count 719 Nthreads 4 nBatches 4
+719 Lists TotalDuration 2681763.7 AverageDuration 3729.8521557719055
+Parallel.ForEach duration 3620.6 us
+Thread 1 Before newStrongweakList Count 0 Capacity 0
+Thread 1 After newStrongweakList Count 470 Capacity 512
+ConcatentateChains 0.116
+
+**** newStrongWeakList 470 Start ****
+Remove call to ListBilevelChainsSorted
+
+**** newStrongWeakList   End ****
+470 StrongWeakList in newStrongWeakList
+138 maxStrongWeakCount, 690 maxElementCount
+>> ExtendStrongWeakList Start 3.5
+>> Parallel.ForEach Started 117.9
+>> Parallel.ForEach Ended 3624.5
+>> ClassifyThread Start 3713.4
+>> ClassifyThread End 3727.6
+>> Create NewStrongweakList Start 3728.4
+>> Create NewStrongweakList End 3789.1
+>> ExtendStrongWeakList ended at 3863.3
+---------- End Iterate_3 3874.3 microseconds ----------
+Iteration 3 TotalInterationTime 4601.7 CreateChains 82615.4 DeltaCreateChains 5283.1
+Iteration 3 TotalInterationTimeUser 326814 CreateChainsUser 326814 DeltaCreateChainsUser 14821
+Iteration 3 TotalInterationTimeTotal 347393 CreateChainsTotal 347393 DeltaCreateChainsTotal 14870
+---------- Start Iterate_4 ----------
+Currently do not recycle ListAndList objects so total is cumulative
+Refill Reservoir iteration 4 - have 0 ListAndList instances 2448 _listStrongWeakList.Count
+_listStrongWeakList.Count 2448 allocatedCount 545 unallocatedCount 1903 allocatedCount+unallocatedCount 2448
+ListsToKeep 15 ListsToReturn 530 ListsToKeep+ListsToReturn 545
+countByLength[ 0]  976
+countByLength[ 3]  239
+countByLength[ 4]  763
+countByLength[ 5]  470
+
+listByLength[ 0]  976
+listByLength[ 3]  239
+listByLength[ 4]  763
+listByLength[ 5]  470
+
+listsByLength[ 3] Count 20 Inuse 239 NotInuse 0 Inuse+NotInuse 239
+listsByLength[ 4] Count 20 Inuse 719 NotInuse 44 Inuse+NotInuse 763
+listsByLength[ 5] Count 20 Inuse 470 NotInuse 0 Inuse+NotInuse 470
+listByLength[ 0]  976
+listByLength[ 3]  239
+listByLength[ 4]  763
+listByLength[ 5]  470
+
+
+*** LogLinkedlistStrongWeakListInuse Start ****
+Reservoir: _listStrongWeakList.Count 2448 _linkedlistStrongWeakListInuse.Count 2448 _linkedlistStrongWeakFree.Count 0
+Reservoir: _listStrongWeakList.Count 2448 _linkedlistStrongWeakListInuse.Count + _linkedlistStrongWeakFree.Count 2448
+*** LogLinkedlistStrongWeakListInuse   End ****
+
+Environment.ProcessorCount 8 NThreads 4
+oldStrongWeakList.Count 470 Nthreads 4 nBatches 4
+470 Lists TotalDuration 3519616.7 AverageDuration 7488.546170212766
+Parallel.ForEach duration 4056.8 us
+Thread 1 Before newStrongweakList Count 0 Capacity 0
+Thread 1 After newStrongweakList Count 1459 Capacity 2048
+ConcatentateChains 0.2173
+
+**** newStrongWeakList 1459 Start ****
+Remove call to ListBilevelChainsSorted
+
+**** newStrongWeakList   End ****
+1459 StrongWeakList in newStrongWeakList
+381 maxStrongWeakCount, 2286 maxElementCount
+>> ExtendStrongWeakList Start 1.3
+>> Parallel.ForEach Started 48.5
+>> Parallel.ForEach Ended 4056.7
+>> ClassifyThread Start 4141.2
+>> ClassifyThread End 4182.5
+>> Create NewStrongweakList Start 4183.6
+>> Create NewStrongweakList End 4315.1
+>> ExtendStrongWeakList ended at 4399.2
+---------- End Iterate_4 4417.8 microseconds ----------
+Index 3 TargetAndSource both begin with 14 [B6]
+together has 11 elements
+ 139 129 132 166 264 410 412 401 341 336 157  S not8-[B6-B3]-8-[B3-B3]-not0-[B3-B9]-0-[B9-C7]-not0-[C7-F7]-0-[F7-F8]-not0-[F8-F8]-1-[F8-F6]-not1-[F6-D6]-1-[D6-D6]-not8-[D6-B6]-8
+Contradictions: Cell [B6] Value 7
+Found Reverse Chain
+ 139 129 132 166 264 410 412 401 341 336 157  S not8-[B6-B3]-8-[B3-B3]-not0-[B3-B9]-0-[B9-C7]-not0-[C7-F7]-0-[F7-F8]-not0-[F8-F8]-1-[F8-F6]-not1-[F6-D6]-1-[D6-D6]-not8-[D6-B6]-8
+Contradictions: Cell [B6] Value 7
+Iteration 4 TotalInterationTime 6526.5 CreateChains 89576 DeltaCreateChains 6960.6
+Iteration 4 TotalInterationTimeUser 343742 CreateChainsUser 343742 DeltaCreateChainsUser 16928
+Iteration 4 TotalInterationTimeTotal 364322 CreateChainsTotal 364322 DeltaCreateChainsTotal 16929
+Iteration 0 TotalInterationTime 5232.5 CreateChains 65260 DeltaCreateChains 9902.2
+Iteration 0 TotalInterationTime 5232.5 CreateChains 65260 DeltaCreateChains 9902.2
+Iteration 0 TotalInterationTimeUser 292756 CreateChainsUser 292756 DeltaCreateChainsUser 37664
+Iteration 0 TotalInterationTimeTotal 308966 CreateChainsTotal 308966 DeltaCreateChainsTotal 37659
+Iteration 1 TotalInterationTime 6514.5 CreateChains 72379.6 DeltaCreateChains 7119.6
+Iteration 1 TotalInterationTime 6514.5 CreateChains 72379.6 DeltaCreateChains 7119.6
+Iteration 1 TotalInterationTimeUser 304992 CreateChainsUser 304992 DeltaCreateChainsUser 12236
+Iteration 1 TotalInterationTimeTotal 321264 CreateChainsTotal 321264 DeltaCreateChainsTotal 12298
+Iteration 2 TotalInterationTime 4363.5 CreateChains 77332.3 DeltaCreateChains 4952.7
+Iteration 2 TotalInterationTime 4363.5 CreateChains 77332.3 DeltaCreateChains 4952.7
+Iteration 2 TotalInterationTimeUser 311993 CreateChainsUser 311993 DeltaCreateChainsUser 7001
+Iteration 2 TotalInterationTimeTotal 332523 CreateChainsTotal 332523 DeltaCreateChainsTotal 11259
+Iteration 3 TotalInterationTime 4601.7 CreateChains 82615.4 DeltaCreateChains 5283.1
+Iteration 3 TotalInterationTime 4601.7 CreateChains 82615.4 DeltaCreateChains 5283.1
+Iteration 3 TotalInterationTimeUser 326814 CreateChainsUser 326814 DeltaCreateChainsUser 14821
+Iteration 3 TotalInterationTimeTotal 347393 CreateChainsTotal 347393 DeltaCreateChainsTotal 14870
+Iteration 4 TotalInterationTime 6526.5 CreateChains 89576 DeltaCreateChains 6960.6
+Iteration 4 TotalInterationTime 6526.5 CreateChains 89576 DeltaCreateChains 6960.6
+Iteration 4 TotalInterationTimeUser 343742 CreateChainsUser 343742 DeltaCreateChainsUser 16928
+Iteration 4 TotalInterationTimeTotal 364322 CreateChainsTotal 364322 DeltaCreateChainsTotal 16929
+Contradiction[0] Cell 14 [B6] Clear 7
+5 Iterations
+Iteration Duration Parallel Strong Bilevel Dropped Undropped  End Contradictions
+     Init  19579.1      0.0      0       0       0         0   88              0
+        0   4568.8   3656.0     88      88       0        88  291
+        1   5846.4   5295.1    291       0     127       164  239
+        2   3132.8   2590.5    239       0       0       239  719
+        3   3874.3   3620.6    719       0     358       359  470
+        4   4417.8   4056.8    470       0       0       470 1459
+    Total  41419.2  19219.0               0       0       0         0    0
+CreateChains 89908.6 microseconds
+TotalMicroseconds 41419.2
+initpluselapsed 19579.1 = timerElapsedInitialize 19579.1 + timerPostElapsed 0
+Notify 101.6 microseconds
+PostInitialize 0.0 microseconds
+FindChainsNew End

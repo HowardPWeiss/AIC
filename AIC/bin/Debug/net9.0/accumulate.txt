@@ -1,0 +1,10 @@
+Counter,-1,Parallel,21883.6,TotalMicroseconds,51373.200000000004,CreateChains,93459.2
+Counter,-1,Parallel,17595.6,TotalMicroseconds,35518.700000000004,CreateChains,89429.3
+Counter,-1,Parallel,333331.8,TotalMicroseconds,353595.5,CreateChains,412173.3
+Counter,-1,Parallel,21191.3,TotalMicroseconds,44049.6,CreateChains,85906.7
+Counter,-1,Parallel,287203.6,TotalMicroseconds,311059.3,CreateChains,371210.4
+Counter,-1,Parallel,288701.9,TotalMicroseconds,306208.39999999997,CreateChains,359848.1
+Counter,-1,Parallel,249535.2,TotalMicroseconds,267809.5,CreateChains,319634.5
+Counter,-1,Parallel,23477.9,TotalMicroseconds,38710.8,CreateChains,86979
+Counter,-1,Parallel,21990,TotalMicroseconds,37385.799999999996,CreateChains,84110.3
+Counter,-1,Parallel,19219,TotalMicroseconds,41419.200000000004,CreateChains,89908.6

@@ -1,0 +1,42 @@
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/bin/Debug/net9.0/AIC
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/bin/Debug/net9.0/AIC.deps.json
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/bin/Debug/net9.0/AIC.runtimeconfig.json
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/bin/Debug/net9.0/AIC.dll
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/bin/Debug/net9.0/AIC.pdb
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/obj/Debug/net9.0/AIC.GeneratedMSBuildEditorConfig.editorconfig
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/obj/Debug/net9.0/AIC.AssemblyInfoInputs.cache
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/obj/Debug/net9.0/AIC.AssemblyInfo.cs
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/obj/Debug/net9.0/AIC.csproj.CoreCompileInputs.cache
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/obj/Debug/net9.0/AIC.dll
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/obj/Debug/net9.0/refint/AIC.dll
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/obj/Debug/net9.0/AIC.pdb
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/obj/Debug/net9.0/AIC.genruntimeconfig.cache
+/home/howard/AICListPerList 2025.09.23 0957 Cleanup and try listofstrongweaklist per thread no improvement/AIC/obj/Debug/net9.0/ref/AIC.dll
+/home/howard/AICListPerList/AIC/bin/Debug/net9.0/AIC
+/home/howard/AICListPerList/AIC/bin/Debug/net9.0/AIC.deps.json
+/home/howard/AICListPerList/AIC/bin/Debug/net9.0/AIC.runtimeconfig.json
+/home/howard/AICListPerList/AIC/bin/Debug/net9.0/AIC.dll
+/home/howard/AICListPerList/AIC/bin/Debug/net9.0/AIC.pdb
+/home/howard/AICListPerList/AIC/obj/Debug/net9.0/AIC.GeneratedMSBuildEditorConfig.editorconfig
+/home/howard/AICListPerList/AIC/obj/Debug/net9.0/AIC.AssemblyInfoInputs.cache
+/home/howard/AICListPerList/AIC/obj/Debug/net9.0/AIC.AssemblyInfo.cs
+/home/howard/AICListPerList/AIC/obj/Debug/net9.0/AIC.csproj.CoreCompileInputs.cache
+/home/howard/AICListPerList/AIC/obj/Debug/net9.0/AIC.dll
+/home/howard/AICListPerList/AIC/obj/Debug/net9.0/refint/AIC.dll
+/home/howard/AICListPerList/AIC/obj/Debug/net9.0/AIC.pdb
+/home/howard/AICListPerList/AIC/obj/Debug/net9.0/AIC.genruntimeconfig.cache
+/home/howard/AICListPerList/AIC/obj/Debug/net9.0/ref/AIC.dll
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/bin/Debug/net9.0/AIC
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/bin/Debug/net9.0/AIC.deps.json
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/bin/Debug/net9.0/AIC.runtimeconfig.json
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/bin/Debug/net9.0/AIC.dll
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/bin/Debug/net9.0/AIC.pdb
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/obj/Debug/net9.0/AIC.GeneratedMSBuildEditorConfig.editorconfig
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/obj/Debug/net9.0/AIC.AssemblyInfoInputs.cache
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/obj/Debug/net9.0/AIC.AssemblyInfo.cs
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/obj/Debug/net9.0/AIC.csproj.CoreCompileInputs.cache
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/obj/Debug/net9.0/AIC.dll
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/obj/Debug/net9.0/refint/AIC.dll
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/obj/Debug/net9.0/AIC.pdb
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/obj/Debug/net9.0/AIC.genruntimeconfig.cache
+/home/howard/AICListPerList 2025.10.18 2110 Use GetRUsage/AIC/obj/Debug/net9.0/ref/AIC.dll
